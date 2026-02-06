@@ -1,0 +1,38 @@
+export const MockEmployee = [
+  {
+    id: 1,
+    name: "John Doe",
+    department: "IT",
+    position: "Developer",
+    birthday: "2024-02-15",
+    leaves: 5,
+    status: "Active",
+  },
+  {
+    id: 2,
+    name: "Jane Smith",
+    department: "HR",
+    position: "Manager",
+    birthday: "2024-03-20",
+    leaves: 3,
+    status: "Active",
+  },
+  {
+    id: 3,
+    name: "William sam",
+    department: "IT",
+    position: "Admin",
+    birthday: "2014-03-1",
+    leaves: 1,
+    status: "Active",
+  },
+  {
+    id: 4,
+    name: "William sam",
+    department: "IT",
+    position: "Admin",
+    birthday: "2014-03-1",
+    leaves: 1,
+    status: "Active",
+  },
+];
